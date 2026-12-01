@@ -1,0 +1,15 @@
+# data and large outputs - do not commit
+RESIDE-6K/
+runs/
+misc/
+parthfiles/
+results_*/dehazed/
+*.pth
+*.zip
+*.log
+__pycache__/
+.venv/
+.DS_Store
+# personal notes
+infocode.txt
+to-add.txt
