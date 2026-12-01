@@ -106,7 +106,7 @@ Trained checkpoints are about 2 GB each (they include optimiser state), so they 
 
 ## Credits
 
-- Project by **Armaan Jain** and **Parth Chaturvedi**.
+- Project by **Armaan** and **Parth**.
 - The x0 and residual diffusion ideas and the original small-network implementations are by **Parth Chaturvedi**. The Dark Channel Prior baseline and the shared network are by **Armaan Jain**. The unified version here retrains everything on one shared network.
 - Dataset: RESIDE (Li et al., 2019).
 
